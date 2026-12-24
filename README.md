@@ -17,7 +17,9 @@ I work on robot software with ROS 2, machine learning, and embedded systems.
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white)
 
 **Languages:** Python, C/C++, HTML/CSS
+
 **Robotics:** ROS 2, URDF, RViz, Gazebo, TF2, Nav2
+
 **Machine learning:** scikit-learn, Keras, data cleaning, model evaluation
 
 ## 📌 Featured projects
